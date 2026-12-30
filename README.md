@@ -1,8 +1,13 @@
-# 贡嘎山 · 中国山岳三维志
+# 贡嘎山 · 中国山岳三维志 ｜ Mount Gongga
 
-[在线游览](https://ironadd.github.io/gonggashan-3d/) · [下载 Blender 和 GLB](https://github.com/ironadd/gonggashan-3d/releases/latest/download/gonggashan-3d-models.zip) · [地形数据许可](public/DATA.txt)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/gonggashan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/gonggashan-3d/releases/latest/download/gonggashan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![从子梅垭口的石垒和经幡前眺望木雅贡嘎，场景渲染](docs/preview.jpg)
+从子梅垭口看雪峰晚照，越过山脊看海螺沟冰川索道。<br>
+[Visit the western shore of Lenggacuo](https://ironadd.github.io/gonggashan-3d/#lengga/walk/2/0) to see Mount Gongga reflected in the lake. Across the ridge, cable cars pass above Hailuogou Glacier.
+
+[![从子梅垭口的石垒和经幡前眺望木雅贡嘎，场景渲染](docs/preview.jpg)](https://ironadd.github.io/gonggashan-3d/)
+
+[地形数据许可](public/DATA.txt)
 
 从子梅垭口向东北眺望，晚霞照亮木雅贡嘎的雪顶。去冷嘎措西岸，可以看见主峰映在湖里。沿西坡往下，古贡嘎寺的木廊围起一方院落，村屋外是牦牛吃草的牧场。山脊另一侧的海螺沟里，缆车越过冰碛，连接干河坝与四号营地。
 
@@ -60,3 +65,21 @@ blender -b --factory-startup -P tools/blender_scene.py -- --glb exports/gonggash
 ## 许可
 
 原创代码与自建模型采用 [MIT](LICENSE)。Three.js 许可见 [THREE-LICENSE.txt](public/THREE-LICENSE.txt)。高程数据和含有地形的模型适用 [Copernicus 数据条款](public/DATA.txt)，再分发时请保留数据来源、许可和免责说明。
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/siguniangshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/siguniangshan.webp" alt="四姑娘山 · Mount Siguniang"><br><strong>四姑娘山</strong><br><sub>Mount Siguniang</sub></a><br><a href="https://github.com/ironadd/siguniangshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/daocheng-yading-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/daocheng-yading.webp" alt="稻城亚丁 · Daocheng Yading"><br><strong>稻城亚丁</strong><br><sub>Daocheng Yading</sub></a><br><a href="https://github.com/ironadd/daocheng-yading-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/yulongxueshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/yulongxueshan.webp" alt="玉龙雪山 · Jade Dragon Snow Mountain"><br><strong>玉龙雪山</strong><br><sub>Jade Dragon Snow Mountain</sub></a><br><a href="https://github.com/ironadd/yulongxueshan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
